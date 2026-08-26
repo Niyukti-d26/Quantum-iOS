@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BEF71DA4B2FB4A618AD167F9 /* QuantumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13DF1E610B8439996975572 /* QuantumApp.swift */; };
+		63EF97A6979F4EF5AF270EC1 /* QuantumPlaygroundViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 460D6FCCED174BEF91955DC0 /* QuantumPlaygroundViewModel.swift */; };
+		4B5420D274054866BA343B46 /* ConceptLearningViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC919012F0A42EC8FD856AF /* ConceptLearningViewModel.swift */; };
+		63ABE45929FD4940AE662CD9 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E33332B08DF04844AAB9A935 /* DashboardViewModel.swift */; };
+		D4C136423D4B431B87A02B80 /* QuantumSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AD29C5302A146A582CD23B9 /* QuantumSimulator.swift */; };
+		92178BF8408E4EF2ABEF5457 /* TwoQubitState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D31D9DAB73B8438DA348D695 /* TwoQubitState.swift */; };
+		23FC83FED5BC4E849E487808 /* QuantumGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 293044E3ABE447648CC60D1F /* QuantumGate.swift */; };
+		94C05337E5A44445A618FE74 /* QuantumStateVector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C235B6A217443BA91C79903 /* QuantumStateVector.swift */; };
+		2B0056B2692F47CF9330E2A9 /* BlochVector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27A1FEFE0D3D44B69E0B59FE /* BlochVector.swift */; };
+		BD15F2FDFB4C46A6A7C2D68B /* EntanglementSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B516B4310A7F4D268E724015 /* EntanglementSimulator.swift */; };
+		B313BDFBDB4D4EDE933C9D7B /* CircuitGateInstance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 967637D405014D609663CAFE /* CircuitGateInstance.swift */; };
+		E8CB9C6D5C1B403FA8509C32 /* StepTransition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 466903DD043D4E56915D5A5B /* StepTransition.swift */; };
+		1B8DC155B3AA4AC8AFE12054 /* MeasurementEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51AE85BFB6A048F8A81A6AB7 /* MeasurementEngine.swift */; };
+		2F8E65B7FEFA4752B6E16389 /* QuantumCircuit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F70B30DBE13427FA414B6BE /* QuantumCircuit.swift */; };
+		8E3A8E560F384A6D97FC20C1 /* QuantumState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DB6E6AAA66E44C0858913C5 /* QuantumState.swift */; };
+		0F2255AA98734F379446175B /* ComplexNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64DB6A6E098C46EDB5C7C628 /* ComplexNumber.swift */; };
+		056C634FB38B46538FAADA5D /* Matrix2x2.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5404E34C9A24DB9993F8B78 /* Matrix2x2.swift */; };
+		A49C319B4DE04984B15BFA1F /* EntanglementQuizModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A19F9DE31FB34891B8523644 /* EntanglementQuizModel.swift */; };
+		DD7639E6EF174B848392D3FE /* LearningModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9539315474D4790A7966611 /* LearningModule.swift */; };
+		82EEE78E81E3464C96077A35 /* Concept.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04FB6BE727B04C269867CDDB /* Concept.swift */; };
+		B0B703E703794BA495DF97E4 /* GuidedStep.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76B69CD2CC284A82B1C2EEFD /* GuidedStep.swift */; };
+		A4083BE63989435094D915C3 /* MetalBlochSphereView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DD778E64BD74FF5BB154363 /* MetalBlochSphereView.swift */; };
+		9A7A5BC6BA8A45509F241438 /* BlochSphereRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A30EEB9BE7F4937AF2BF485 /* BlochSphereRenderer.swift */; };
+		0DE9AEEFA73E493DB98A6BE6 /* MetalMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9366E530802042BEA890A4EC /* MetalMath.swift */; };
+		6C939F7867BC4757AF01619D /* SphereMeshGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5504979A54AA483BA118EA10 /* SphereMeshGenerator.swift */; };
+		99A4CB56AD3F4254B0804328 /* BlochSphereContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEB25BFD82DC4892A12580BA /* BlochSphereContainerView.swift */; };
+		8ECBB128E53348A2A940FE7D /* StateVectorHUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9AF4559F5E4410BB673FDA /* StateVectorHUDView.swift */; };
+		20D7DDAC50544C0C8067CA68 /* DualBlochSphereMetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8BCEF5226444A229DEBDE44 /* DualBlochSphereMetalView.swift */; };
+		F133DF8DAABD4EB4AA30E71B /* MultiQubitAmplitudesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F020F00DC04D319F9F74F5 /* MultiQubitAmplitudesView.swift */; };
+		E17ED88A41A84DFEB5CA5BE9 /* NeonCardModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE833B44A7C54B3BADCF5032 /* NeonCardModifier.swift */; };
+		D736BD0358134783AF2809D8 /* MeasurementHistogramModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E1A8FB227C546629F001374 /* MeasurementHistogramModal.swift */; };
+		A4C070D6C365463DB13DD600 /* BlochSphereCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 768EB0F60B5E4277AA9C40CC /* BlochSphereCardView.swift */; };
+		25EE011C521C4C078134F585 /* GatePaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0C89126B13A4D95B586BBD9 /* GatePaletteView.swift */; };
+		40526BE0577C42439587277D /* PresetCircuitPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E933D7497BF4F1D80293C6B /* PresetCircuitPicker.swift */; };
+		FD6883F2228B4D82A231E66A /* ToastBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53146B2076624825A0AA3B4B /* ToastBannerView.swift */; };
+		D2836D71D9A34428A597A8F0 /* CircuitBuilderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41827CAD102463C9AB694A7 /* CircuitBuilderView.swift */; };
+		CA38880D353A4B9581F12286 /* ProbabilityGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E7EDE8F7674A6398B6A8DA /* ProbabilityGaugeView.swift */; };
+		A547AC8C8598453793E27AF4 /* PlaybackControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9411C13A0B404DB7A22C238B /* PlaybackControlsView.swift */; };
+		5CB30FC550E8417EAF3421E5 /* BeforeGateAfterCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C07D3D755A64B539CCAC9BC /* BeforeGateAfterCardView.swift */; };
+		70C911FAECC54988883B0FE9 /* GateInspectorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7539F9E6E3542DE8480372F /* GateInspectorSheet.swift */; };
+		D205CC1D556A454E98753B8A /* HapticFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61561188256140989926CC54 /* HapticFeedback.swift */; };
+		0B117B456A63441D829AA026 /* QuantumGateButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 160B06B4706A4CD28DDC41E3 /* QuantumGateButton.swift */; };
+		41785D2FE57C40D7B1AF34E0 /* MeasurementLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32D1ED70C516464AB8BD95A7 /* MeasurementLabView.swift */; };
+		A8A3228BBB2043DDAC7286F5 /* TheorySectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC9225344114CC08C4BBC13 /* TheorySectionView.swift */; };
+		3387B59813A44F97867BB9D6 /* ConceptDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F4352A6617D4DD1BF78B6F8 /* ConceptDetailView.swift */; };
+		A5CF71FEFBA4405C90638553 /* AIAnalogyCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22887D288B77451789002F1D /* AIAnalogyCardView.swift */; };
+		51200B6FF188430790A4A716 /* GuidedLearningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2FBCD90DABF4733BCF871FD /* GuidedLearningView.swift */; };
+		D243CB1A71FA4963A13F5728 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 826FC53DBF1441409EF8F74F /* DashboardView.swift */; };
+		766B709A0C564BE78A1F0316 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDFE084AA6EF4394A7F8DD6C /* MainTabView.swift */; };
+		71D0561F43D44869974DCFDD /* QuantumPlaygroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60C9EBD9F2741A5A8BE2C7D /* QuantumPlaygroundView.swift */; };
+		0636F70A65404C69AAD9A9A9 /* SocraticQuizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CFC0C198308462A980EC854 /* SocraticQuizView.swift */; };
+		BD52966D09E54E2D9085073D /* EntanglementBridgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CED98AE66E84846A251DD05 /* EntanglementBridgeView.swift */; };
+		CDD0CF5963E64ED7A800FE7F /* EntanglementStoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51C7E43F3714FA3A8BAB96F /* EntanglementStoryView.swift */; };
+		B6F6FA1353834F5B90505BF4 /* InteractiveEntanglementLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F996893BAF4FF9BA155305 /* InteractiveEntanglementLabView.swift */; };
+		B4C1B0ABFAF74714A23889D7 /* HandTrackingCameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B5FE891C629441E88D51852 /* HandTrackingCameraView.swift */; };
+		A8C210B14C9845908FD5B60E /* HandTrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CC7946E8539438CA8073BCB /* HandTrackingService.swift */; };
+		3BFFC7A1F06E4E7C88BD760A /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30460394244444F4A03A502F /* AuthenticationService.swift */; };
+		40342DDC48A3452C8AC99D2C /* LearningProgressService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 665ECE543AEA4A54B3996BED /* LearningProgressService.swift */; };
+		2AEFB555744E4EB8A2B3DD17 /* AIExplanationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82B3900967AB4A23927243A1 /* AIExplanationService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7C771FED5F1648A29EC33481 /* Quantum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Quantum.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E13DF1E610B8439996975572 /* QuantumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumApp.swift"; path = "Quantum/QuantumApp.swift"; sourceTree = "<group>"; };
+		460D6FCCED174BEF91955DC0 /* QuantumPlaygroundViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumPlaygroundViewModel.swift"; path = "Quantum/ViewModels/QuantumPlaygroundViewModel.swift"; sourceTree = "<group>"; };
+		FBC919012F0A42EC8FD856AF /* ConceptLearningViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ConceptLearningViewModel.swift"; path = "Quantum/ViewModels/ConceptLearningViewModel.swift"; sourceTree = "<group>"; };
+		E33332B08DF04844AAB9A935 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DashboardViewModel.swift"; path = "Quantum/ViewModels/DashboardViewModel.swift"; sourceTree = "<group>"; };
+		3AD29C5302A146A582CD23B9 /* QuantumSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumSimulator.swift"; path = "Quantum/Core/QuantumEngine/QuantumSimulator.swift"; sourceTree = "<group>"; };
+		D31D9DAB73B8438DA348D695 /* TwoQubitState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TwoQubitState.swift"; path = "Quantum/Core/QuantumEngine/TwoQubitState.swift"; sourceTree = "<group>"; };
+		293044E3ABE447648CC60D1F /* QuantumGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumGate.swift"; path = "Quantum/Core/QuantumEngine/QuantumGate.swift"; sourceTree = "<group>"; };
+		5C235B6A217443BA91C79903 /* QuantumStateVector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumStateVector.swift"; path = "Quantum/Core/QuantumEngine/QuantumStateVector.swift"; sourceTree = "<group>"; };
+		27A1FEFE0D3D44B69E0B59FE /* BlochVector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BlochVector.swift"; path = "Quantum/Core/QuantumEngine/BlochVector.swift"; sourceTree = "<group>"; };
+		B516B4310A7F4D268E724015 /* EntanglementSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EntanglementSimulator.swift"; path = "Quantum/Core/QuantumEngine/EntanglementSimulator.swift"; sourceTree = "<group>"; };
+		967637D405014D609663CAFE /* CircuitGateInstance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CircuitGateInstance.swift"; path = "Quantum/Core/QuantumEngine/CircuitGateInstance.swift"; sourceTree = "<group>"; };
+		466903DD043D4E56915D5A5B /* StepTransition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StepTransition.swift"; path = "Quantum/Core/QuantumEngine/StepTransition.swift"; sourceTree = "<group>"; };
+		51AE85BFB6A048F8A81A6AB7 /* MeasurementEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MeasurementEngine.swift"; path = "Quantum/Core/QuantumEngine/MeasurementEngine.swift"; sourceTree = "<group>"; };
+		1F70B30DBE13427FA414B6BE /* QuantumCircuit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumCircuit.swift"; path = "Quantum/Core/QuantumEngine/QuantumCircuit.swift"; sourceTree = "<group>"; };
+		0DB6E6AAA66E44C0858913C5 /* QuantumState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumState.swift"; path = "Quantum/Core/QuantumEngine/QuantumState.swift"; sourceTree = "<group>"; };
+		64DB6A6E098C46EDB5C7C628 /* ComplexNumber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ComplexNumber.swift"; path = "Quantum/Core/Math/ComplexNumber.swift"; sourceTree = "<group>"; };
+		C5404E34C9A24DB9993F8B78 /* Matrix2x2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Matrix2x2.swift"; path = "Quantum/Core/Math/Matrix2x2.swift"; sourceTree = "<group>"; };
+		A19F9DE31FB34891B8523644 /* EntanglementQuizModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EntanglementQuizModel.swift"; path = "Quantum/Core/EntanglementQuiz/EntanglementQuizModel.swift"; sourceTree = "<group>"; };
+		D9539315474D4790A7966611 /* LearningModule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LearningModule.swift"; path = "Quantum/Models/LearningModule.swift"; sourceTree = "<group>"; };
+		04FB6BE727B04C269867CDDB /* Concept.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Concept.swift"; path = "Quantum/Models/Concept.swift"; sourceTree = "<group>"; };
+		76B69CD2CC284A82B1C2EEFD /* GuidedStep.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GuidedStep.swift"; path = "Quantum/Models/GuidedStep.swift"; sourceTree = "<group>"; };
+		4DD778E64BD74FF5BB154363 /* MetalBlochSphereView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MetalBlochSphereView.swift"; path = "Quantum/MetalRenderer/MetalBlochSphereView.swift"; sourceTree = "<group>"; };
+		8A30EEB9BE7F4937AF2BF485 /* BlochSphereRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BlochSphereRenderer.swift"; path = "Quantum/MetalRenderer/BlochSphereRenderer.swift"; sourceTree = "<group>"; };
+		9366E530802042BEA890A4EC /* MetalMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MetalMath.swift"; path = "Quantum/MetalRenderer/Geometry/MetalMath.swift"; sourceTree = "<group>"; };
+		5504979A54AA483BA118EA10 /* SphereMeshGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SphereMeshGenerator.swift"; path = "Quantum/MetalRenderer/Geometry/SphereMeshGenerator.swift"; sourceTree = "<group>"; };
+		BEB25BFD82DC4892A12580BA /* BlochSphereContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BlochSphereContainerView.swift"; path = "Quantum/Views/Metal/BlochSphereContainerView.swift"; sourceTree = "<group>"; };
+		AC9AF4559F5E4410BB673FDA /* StateVectorHUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StateVectorHUDView.swift"; path = "Quantum/Views/Metal/StateVectorHUDView.swift"; sourceTree = "<group>"; };
+		C8BCEF5226444A229DEBDE44 /* DualBlochSphereMetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DualBlochSphereMetalView.swift"; path = "Quantum/Views/Metal/DualBlochSphereMetalView.swift"; sourceTree = "<group>"; };
+		D8F020F00DC04D319F9F74F5 /* MultiQubitAmplitudesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MultiQubitAmplitudesView.swift"; path = "Quantum/Views/Components/MultiQubitAmplitudesView.swift"; sourceTree = "<group>"; };
+		DE833B44A7C54B3BADCF5032 /* NeonCardModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "NeonCardModifier.swift"; path = "Quantum/Views/Components/NeonCardModifier.swift"; sourceTree = "<group>"; };
+		3E1A8FB227C546629F001374 /* MeasurementHistogramModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MeasurementHistogramModal.swift"; path = "Quantum/Views/Components/MeasurementHistogramModal.swift"; sourceTree = "<group>"; };
+		768EB0F60B5E4277AA9C40CC /* BlochSphereCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BlochSphereCardView.swift"; path = "Quantum/Views/Components/BlochSphereCardView.swift"; sourceTree = "<group>"; };
+		D0C89126B13A4D95B586BBD9 /* GatePaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GatePaletteView.swift"; path = "Quantum/Views/Components/GatePaletteView.swift"; sourceTree = "<group>"; };
+		3E933D7497BF4F1D80293C6B /* PresetCircuitPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PresetCircuitPicker.swift"; path = "Quantum/Views/Components/PresetCircuitPicker.swift"; sourceTree = "<group>"; };
+		53146B2076624825A0AA3B4B /* ToastBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ToastBannerView.swift"; path = "Quantum/Views/Components/ToastBannerView.swift"; sourceTree = "<group>"; };
+		F41827CAD102463C9AB694A7 /* CircuitBuilderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CircuitBuilderView.swift"; path = "Quantum/Views/Components/CircuitBuilderView.swift"; sourceTree = "<group>"; };
+		70E7EDE8F7674A6398B6A8DA /* ProbabilityGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ProbabilityGaugeView.swift"; path = "Quantum/Views/Components/ProbabilityGaugeView.swift"; sourceTree = "<group>"; };
+		9411C13A0B404DB7A22C238B /* PlaybackControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PlaybackControlsView.swift"; path = "Quantum/Views/Components/PlaybackControlsView.swift"; sourceTree = "<group>"; };
+		2C07D3D755A64B539CCAC9BC /* BeforeGateAfterCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BeforeGateAfterCardView.swift"; path = "Quantum/Views/Components/BeforeGateAfterCardView.swift"; sourceTree = "<group>"; };
+		A7539F9E6E3542DE8480372F /* GateInspectorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GateInspectorSheet.swift"; path = "Quantum/Views/Components/GateInspectorSheet.swift"; sourceTree = "<group>"; };
+		61561188256140989926CC54 /* HapticFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HapticFeedback.swift"; path = "Quantum/Views/Components/HapticFeedback.swift"; sourceTree = "<group>"; };
+		160B06B4706A4CD28DDC41E3 /* QuantumGateButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumGateButton.swift"; path = "Quantum/Views/Components/QuantumGateButton.swift"; sourceTree = "<group>"; };
+		32D1ED70C516464AB8BD95A7 /* MeasurementLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MeasurementLabView.swift"; path = "Quantum/Views/Concepts/MeasurementLabView.swift"; sourceTree = "<group>"; };
+		BCC9225344114CC08C4BBC13 /* TheorySectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TheorySectionView.swift"; path = "Quantum/Views/Concepts/TheorySectionView.swift"; sourceTree = "<group>"; };
+		6F4352A6617D4DD1BF78B6F8 /* ConceptDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ConceptDetailView.swift"; path = "Quantum/Views/Concepts/ConceptDetailView.swift"; sourceTree = "<group>"; };
+		22887D288B77451789002F1D /* AIAnalogyCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AIAnalogyCardView.swift"; path = "Quantum/Views/Concepts/AIAnalogyCardView.swift"; sourceTree = "<group>"; };
+		C2FBCD90DABF4733BCF871FD /* GuidedLearningView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GuidedLearningView.swift"; path = "Quantum/Views/Concepts/GuidedLearningView.swift"; sourceTree = "<group>"; };
+		826FC53DBF1441409EF8F74F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DashboardView.swift"; path = "Quantum/Views/Main/DashboardView.swift"; sourceTree = "<group>"; };
+		FDFE084AA6EF4394A7F8DD6C /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MainTabView.swift"; path = "Quantum/Views/Main/MainTabView.swift"; sourceTree = "<group>"; };
+		F60C9EBD9F2741A5A8BE2C7D /* QuantumPlaygroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuantumPlaygroundView.swift"; path = "Quantum/Views/Main/QuantumPlaygroundView.swift"; sourceTree = "<group>"; };
+		5CFC0C198308462A980EC854 /* SocraticQuizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SocraticQuizView.swift"; path = "Quantum/Views/Entanglement/SocraticQuizView.swift"; sourceTree = "<group>"; };
+		3CED98AE66E84846A251DD05 /* EntanglementBridgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EntanglementBridgeView.swift"; path = "Quantum/Views/Entanglement/EntanglementBridgeView.swift"; sourceTree = "<group>"; };
+		C51C7E43F3714FA3A8BAB96F /* EntanglementStoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EntanglementStoryView.swift"; path = "Quantum/Views/Entanglement/EntanglementStoryView.swift"; sourceTree = "<group>"; };
+		46F996893BAF4FF9BA155305 /* InteractiveEntanglementLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "InteractiveEntanglementLabView.swift"; path = "Quantum/Views/Entanglement/InteractiveEntanglementLabView.swift"; sourceTree = "<group>"; };
+		1B5FE891C629441E88D51852 /* HandTrackingCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HandTrackingCameraView.swift"; path = "Quantum/Views/HandTracking/HandTrackingCameraView.swift"; sourceTree = "<group>"; };
+		7CC7946E8539438CA8073BCB /* HandTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HandTrackingService.swift"; path = "Quantum/Views/HandTracking/HandTrackingService.swift"; sourceTree = "<group>"; };
+		30460394244444F4A03A502F /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AuthenticationService.swift"; path = "Quantum/Services/AuthenticationService.swift"; sourceTree = "<group>"; };
+		665ECE543AEA4A54B3996BED /* LearningProgressService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LearningProgressService.swift"; path = "Quantum/Services/LearningProgressService.swift"; sourceTree = "<group>"; };
+		82B3900967AB4A23927243A1 /* AIExplanationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AIExplanationService.swift"; path = "Quantum/Services/AIExplanationService.swift"; sourceTree = "<group>"; };
+		A439A086812243348C47C4F9 /* BlochShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; name = "BlochShaders.metal"; path = "Quantum/MetalRenderer/Shaders/BlochShaders.metal"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9A9FC079852C4B849F670563 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ECDADBF2907247FCBDDFCD5A = {
+			isa = PBXGroup;
+			children = (
+				21027C76C8C34FCCA278DF1A /* Quantum */,
+				A60395E7E4894C3EAAD2C2F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		21027C76C8C34FCCA278DF1A /* Quantum */ = {
+			isa = PBXGroup;
+			children = (
+				E13DF1E610B8439996975572 /* QuantumApp.swift */,
+				460D6FCCED174BEF91955DC0 /* QuantumPlaygroundViewModel.swift */,
+				FBC919012F0A42EC8FD856AF /* ConceptLearningViewModel.swift */,
+				E33332B08DF04844AAB9A935 /* DashboardViewModel.swift */,
+				3AD29C5302A146A582CD23B9 /* QuantumSimulator.swift */,
+				D31D9DAB73B8438DA348D695 /* TwoQubitState.swift */,
+				293044E3ABE447648CC60D1F /* QuantumGate.swift */,
+				5C235B6A217443BA91C79903 /* QuantumStateVector.swift */,
+				27A1FEFE0D3D44B69E0B59FE /* BlochVector.swift */,
+				B516B4310A7F4D268E724015 /* EntanglementSimulator.swift */,
+				967637D405014D609663CAFE /* CircuitGateInstance.swift */,
+				466903DD043D4E56915D5A5B /* StepTransition.swift */,
+				51AE85BFB6A048F8A81A6AB7 /* MeasurementEngine.swift */,
+				1F70B30DBE13427FA414B6BE /* QuantumCircuit.swift */,
+				0DB6E6AAA66E44C0858913C5 /* QuantumState.swift */,
+				64DB6A6E098C46EDB5C7C628 /* ComplexNumber.swift */,
+				C5404E34C9A24DB9993F8B78 /* Matrix2x2.swift */,
+				A19F9DE31FB34891B8523644 /* EntanglementQuizModel.swift */,
+				D9539315474D4790A7966611 /* LearningModule.swift */,
+				04FB6BE727B04C269867CDDB /* Concept.swift */,
+				76B69CD2CC284A82B1C2EEFD /* GuidedStep.swift */,
+				4DD778E64BD74FF5BB154363 /* MetalBlochSphereView.swift */,
+				8A30EEB9BE7F4937AF2BF485 /* BlochSphereRenderer.swift */,
+				9366E530802042BEA890A4EC /* MetalMath.swift */,
+				5504979A54AA483BA118EA10 /* SphereMeshGenerator.swift */,
+				BEB25BFD82DC4892A12580BA /* BlochSphereContainerView.swift */,
+				AC9AF4559F5E4410BB673FDA /* StateVectorHUDView.swift */,
+				C8BCEF5226444A229DEBDE44 /* DualBlochSphereMetalView.swift */,
+				D8F020F00DC04D319F9F74F5 /* MultiQubitAmplitudesView.swift */,
+				DE833B44A7C54B3BADCF5032 /* NeonCardModifier.swift */,
+				3E1A8FB227C546629F001374 /* MeasurementHistogramModal.swift */,
+				768EB0F60B5E4277AA9C40CC /* BlochSphereCardView.swift */,
+				D0C89126B13A4D95B586BBD9 /* GatePaletteView.swift */,
+				3E933D7497BF4F1D80293C6B /* PresetCircuitPicker.swift */,
+				53146B2076624825A0AA3B4B /* ToastBannerView.swift */,
+				F41827CAD102463C9AB694A7 /* CircuitBuilderView.swift */,
+				70E7EDE8F7674A6398B6A8DA /* ProbabilityGaugeView.swift */,
+				9411C13A0B404DB7A22C238B /* PlaybackControlsView.swift */,
+				2C07D3D755A64B539CCAC9BC /* BeforeGateAfterCardView.swift */,
+				A7539F9E6E3542DE8480372F /* GateInspectorSheet.swift */,
+				61561188256140989926CC54 /* HapticFeedback.swift */,
+				160B06B4706A4CD28DDC41E3 /* QuantumGateButton.swift */,
+				32D1ED70C516464AB8BD95A7 /* MeasurementLabView.swift */,
+				BCC9225344114CC08C4BBC13 /* TheorySectionView.swift */,
+				6F4352A6617D4DD1BF78B6F8 /* ConceptDetailView.swift */,
+				22887D288B77451789002F1D /* AIAnalogyCardView.swift */,
+				C2FBCD90DABF4733BCF871FD /* GuidedLearningView.swift */,
+				826FC53DBF1441409EF8F74F /* DashboardView.swift */,
+				FDFE084AA6EF4394A7F8DD6C /* MainTabView.swift */,
+				F60C9EBD9F2741A5A8BE2C7D /* QuantumPlaygroundView.swift */,
+				5CFC0C198308462A980EC854 /* SocraticQuizView.swift */,
+				3CED98AE66E84846A251DD05 /* EntanglementBridgeView.swift */,
+				C51C7E43F3714FA3A8BAB96F /* EntanglementStoryView.swift */,
+				46F996893BAF4FF9BA155305 /* InteractiveEntanglementLabView.swift */,
+				1B5FE891C629441E88D51852 /* HandTrackingCameraView.swift */,
+				7CC7946E8539438CA8073BCB /* HandTrackingService.swift */,
+				30460394244444F4A03A502F /* AuthenticationService.swift */,
+				665ECE543AEA4A54B3996BED /* LearningProgressService.swift */,
+				82B3900967AB4A23927243A1 /* AIExplanationService.swift */,
+				A439A086812243348C47C4F9 /* BlochShaders.metal */,
+			);
+			name = Quantum;
+			sourceTree = "<group>";
+		};
+		A60395E7E4894C3EAAD2C2F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7C771FED5F1648A29EC33481 /* Quantum.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B3A82577262E4A1487975A98 /* Quantum */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 019CBFA3502D4159A4CAF1BF /* Build configuration list for PBXNativeTarget "Quantum" */;
+			buildPhases = (
+				F10D0931AA4E4280A850F4D9 /* Sources */,
+				9A9FC079852C4B849F670563 /* Frameworks */,
+				3B66BD7A23FA4527889BB163 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Quantum;
+			productName = Quantum;
+			productReference = 7C771FED5F1648A29EC33481 /* Quantum.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		09476B436C1C4CF29837CFC1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B3A82577262E4A1487975A98 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 8717057D3C6C4FAFB8BAEB85 /* Build configuration list for PBXProject "Quantum" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ECDADBF2907247FCBDDFCD5A;
+			productRefGroup = A60395E7E4894C3EAAD2C2F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B3A82577262E4A1487975A98 /* Quantum */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3B66BD7A23FA4527889BB163 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F10D0931AA4E4280A850F4D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BEF71DA4B2FB4A618AD167F9 /* QuantumApp.swift in Sources */,
+				63EF97A6979F4EF5AF270EC1 /* QuantumPlaygroundViewModel.swift in Sources */,
+				4B5420D274054866BA343B46 /* ConceptLearningViewModel.swift in Sources */,
+				63ABE45929FD4940AE662CD9 /* DashboardViewModel.swift in Sources */,
+				D4C136423D4B431B87A02B80 /* QuantumSimulator.swift in Sources */,
+				92178BF8408E4EF2ABEF5457 /* TwoQubitState.swift in Sources */,
+				23FC83FED5BC4E849E487808 /* QuantumGate.swift in Sources */,
+				94C05337E5A44445A618FE74 /* QuantumStateVector.swift in Sources */,
+				2B0056B2692F47CF9330E2A9 /* BlochVector.swift in Sources */,
+				BD15F2FDFB4C46A6A7C2D68B /* EntanglementSimulator.swift in Sources */,
+				B313BDFBDB4D4EDE933C9D7B /* CircuitGateInstance.swift in Sources */,
+				E8CB9C6D5C1B403FA8509C32 /* StepTransition.swift in Sources */,
+				1B8DC155B3AA4AC8AFE12054 /* MeasurementEngine.swift in Sources */,
+				2F8E65B7FEFA4752B6E16389 /* QuantumCircuit.swift in Sources */,
+				8E3A8E560F384A6D97FC20C1 /* QuantumState.swift in Sources */,
+				0F2255AA98734F379446175B /* ComplexNumber.swift in Sources */,
+				056C634FB38B46538FAADA5D /* Matrix2x2.swift in Sources */,
+				A49C319B4DE04984B15BFA1F /* EntanglementQuizModel.swift in Sources */,
+				DD7639E6EF174B848392D3FE /* LearningModule.swift in Sources */,
+				82EEE78E81E3464C96077A35 /* Concept.swift in Sources */,
+				B0B703E703794BA495DF97E4 /* GuidedStep.swift in Sources */,
+				A4083BE63989435094D915C3 /* MetalBlochSphereView.swift in Sources */,
+				9A7A5BC6BA8A45509F241438 /* BlochSphereRenderer.swift in Sources */,
+				0DE9AEEFA73E493DB98A6BE6 /* MetalMath.swift in Sources */,
+				6C939F7867BC4757AF01619D /* SphereMeshGenerator.swift in Sources */,
+				99A4CB56AD3F4254B0804328 /* BlochSphereContainerView.swift in Sources */,
+				8ECBB128E53348A2A940FE7D /* StateVectorHUDView.swift in Sources */,
+				20D7DDAC50544C0C8067CA68 /* DualBlochSphereMetalView.swift in Sources */,
+				F133DF8DAABD4EB4AA30E71B /* MultiQubitAmplitudesView.swift in Sources */,
+				E17ED88A41A84DFEB5CA5BE9 /* NeonCardModifier.swift in Sources */,
+				D736BD0358134783AF2809D8 /* MeasurementHistogramModal.swift in Sources */,
+				A4C070D6C365463DB13DD600 /* BlochSphereCardView.swift in Sources */,
+				25EE011C521C4C078134F585 /* GatePaletteView.swift in Sources */,
+				40526BE0577C42439587277D /* PresetCircuitPicker.swift in Sources */,
+				FD6883F2228B4D82A231E66A /* ToastBannerView.swift in Sources */,
+				D2836D71D9A34428A597A8F0 /* CircuitBuilderView.swift in Sources */,
+				CA38880D353A4B9581F12286 /* ProbabilityGaugeView.swift in Sources */,
+				A547AC8C8598453793E27AF4 /* PlaybackControlsView.swift in Sources */,
+				5CB30FC550E8417EAF3421E5 /* BeforeGateAfterCardView.swift in Sources */,
+				70C911FAECC54988883B0FE9 /* GateInspectorSheet.swift in Sources */,
+				D205CC1D556A454E98753B8A /* HapticFeedback.swift in Sources */,
+				0B117B456A63441D829AA026 /* QuantumGateButton.swift in Sources */,
+				41785D2FE57C40D7B1AF34E0 /* MeasurementLabView.swift in Sources */,
+				A8A3228BBB2043DDAC7286F5 /* TheorySectionView.swift in Sources */,
+				3387B59813A44F97867BB9D6 /* ConceptDetailView.swift in Sources */,
+				A5CF71FEFBA4405C90638553 /* AIAnalogyCardView.swift in Sources */,
+				51200B6FF188430790A4A716 /* GuidedLearningView.swift in Sources */,
+				D243CB1A71FA4963A13F5728 /* DashboardView.swift in Sources */,
+				766B709A0C564BE78A1F0316 /* MainTabView.swift in Sources */,
+				71D0561F43D44869974DCFDD /* QuantumPlaygroundView.swift in Sources */,
+				0636F70A65404C69AAD9A9A9 /* SocraticQuizView.swift in Sources */,
+				BD52966D09E54E2D9085073D /* EntanglementBridgeView.swift in Sources */,
+				CDD0CF5963E64ED7A800FE7F /* EntanglementStoryView.swift in Sources */,
+				B6F6FA1353834F5B90505BF4 /* InteractiveEntanglementLabView.swift in Sources */,
+				B4C1B0ABFAF74714A23889D7 /* HandTrackingCameraView.swift in Sources */,
+				A8C210B14C9845908FD5B60E /* HandTrackingService.swift in Sources */,
+				3BFFC7A1F06E4E7C88BD760A /* AuthenticationService.swift in Sources */,
+				40342DDC48A3452C8AC99D2C /* LearningProgressService.swift in Sources */,
+				2AEFB555744E4EB8A2B3DD17 /* AIExplanationService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		820B90C529894CB9B8387238 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_PREVIEWS = NO;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C12C868093BD40F582EEC33D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_PREVIEWS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		5C3BD76C00B741D7A70AA8AF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Quantum";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quantum.macos.learning;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		E3D5FA474AE345FD982B07EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Quantum";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.quantum.macos.learning;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8717057D3C6C4FAFB8BAEB85 /* Build configuration list for PBXProject "Quantum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				820B90C529894CB9B8387238 /* Debug */,
+				C12C868093BD40F582EEC33D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		019CBFA3502D4159A4CAF1BF /* Build configuration list for PBXNativeTarget "Quantum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5C3BD76C00B741D7A70AA8AF /* Debug */,
+				E3D5FA474AE345FD982B07EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 09476B436C1C4CF29837CFC1 /* Project object */;
+}
